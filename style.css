@@ -1,0 +1,230 @@
+:root {
+  --charcoal: #2b2b2b;
+  --steel: #4a5a6a;
+  --cream: #f5f1e8;
+  --orange: #e8590c;
+  --orange-dark: #c44a08;
+  --line: #d8d2c4;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.site-page {
+  margin: 0;
+  background: var(--cream);
+  color: var(--charcoal);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Nav */
+.site-nav {
+  position: sticky;
+  top: 0;
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+  z-index: 10;
+}
+
+.site-nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 18px;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: var(--steel);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.site-nav a:hover {
+  color: var(--orange);
+}
+
+/* Sections */
+section {
+  padding: 60px 24px;
+  scroll-margin-top: 70px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+section h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+section > p {
+  color: #4d4d4d;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+/* Hero */
+.hero {
+  padding: 80px 24px 60px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 0 0 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--orange);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 24px;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background: var(--orange-dark);
+}
+
+/* Cards (about + services) */
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 20px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.card h3 {
+  color: var(--orange);
+  margin-top: 0;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card li {
+  padding: 6px 0;
+  border-bottom: 1px solid #f0ece1;
+}
+
+.card li:last-child {
+  border-bottom: none;
+}
+
+/* Why choose us */
+.why {
+  background: var(--charcoal);
+  color: var(--cream);
+  border-radius: 8px;
+  padding: 30px;
+  text-align: left;
+}
+
+.why h3 {
+  color: #fff;
+  margin-top: 0;
+}
+
+.why ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.why li {
+  padding: 6px 0;
+}
+
+/* Contact */
+.contact-card {
+  background: var(--charcoal);
+  color: var(--cream);
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 400px;
+  margin: 0 auto 20px;
+  text-align: left;
+}
+
+.contact-card strong {
+  color: var(--orange);
+}
+
+.contact-form {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 24px;
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.contact-form div {
+  margin-bottom: 14px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.contact-form button {
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: var(--orange-dark);
+}
+
+/* Footer */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+img {
+    height: 20%;
+    width: 20%;
+}
